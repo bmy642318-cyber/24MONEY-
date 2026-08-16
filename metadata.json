@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix 24money - Creative Assembly AI Machines",
+  "description": "Creative Assembly AI Machines automated 24/7 income tracker, instant deposit, wallet and withdrawal checkout, lucky draw, and team referral rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
